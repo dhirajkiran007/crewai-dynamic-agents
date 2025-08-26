@@ -24,14 +24,16 @@ The CrewAI Dynamic Agent Creation System is an advanced AI orchestration platfor
 
 ## 🏗️ Architecture
 
+```mermaid
 graph TD
-A[User Query] --> B[Principal Agent]
-B --> C[Query Analysis & Task Breakdown]
-C --> D[Builder Agent]
-D --> E[Generate Agent & Task Code]
-E --> F[Dynamic Crew Creation]
-F --> G[Execute Specialized Agents]
-G --> H[Collect & Synthesize Results]
+    A[User Query] --> B[Principal Agent]
+    B --> C[Query Analysis & Task Breakdown]
+    C --> D[Builder Agent]
+    D --> E[Generate Agent & Task Code]
+    E --> F[Dynamic Crew Creation]
+    F --> G[Execute Specialized Agents]
+    G --> H[Collect & Synthesize Results]
+```
 
 ## 📌 Components
 
@@ -187,4 +189,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Made with using CrewAI and Python**
 
 *Transform your ideas into intelligent AI agent workflows*
+
 
