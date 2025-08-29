@@ -42,3 +42,14 @@ AGENT_TOOL_MAPPING = {
     "builder_agent": ["code_docs_tool"],
     "dynamic_agents": ["reranker_tools", "ner_tools"]  # Available for dynamic assignment
 }
+
+# MCP Configuration
+MCP_ENABLED = os.getenv("MCP_ENABLED", "false").lower() == "true"
+MCP_SERVER_ENDPOINT = os.getenv("MCP_SERVER_ENDPOINT", "http://localhost:8000")
+MCP_SERVER_PORT = int(os.getenv("MCP_SERVER_PORT", "8000"))
+
+# Tool Selection Mode
+TOOL_MODE = os.getenv("TOOL_MODE", "embedded")  # "embedded" or "mcp" or "auto"
+
+# Fallback Options
+MCP_FALLBACK_TO_EMBEDDED = os.getenv("MCP_FALLBACK_TO_EMBEDDED", "true").lower() == "true"

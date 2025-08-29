@@ -1,0 +1,9 @@
+{
+  "openai_model": "gpt-4o-mini",
+  "embedding_model": "text-embedding-ada-002",
+  "vector_db_path": "./vector_db",
+  "collection_name": "documents_test",
+  "chunk_size": 1000,
+  "chunk_overlap": 200,
+  "crewai_docs_url": "https://docs.crewai.com/"
+}

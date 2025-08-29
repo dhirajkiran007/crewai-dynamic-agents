@@ -1,0 +1,27 @@
+# MCP Framework
+mcp>=1.0.0
+
+# LangChain Stack
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-openai>=0.0.5
+
+# Vector Database
+chromadb>=0.4.0
+
+# Document Processing
+pdfplumber>=0.9.0
+
+# AI/ML
+openai>=1.10.0
+duckduckgo-search>=3.9.0
+
+# CrewAI Tools
+crewai-tools>=0.1.0
+
+# Web Framework (for health checks)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# Utilities
+pydantic>=2.0.0
