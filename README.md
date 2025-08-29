@@ -59,7 +59,7 @@ C --> E[RAG Reranker Tool]
 C --> F[Entity Extraction Tool]
 C --> G[Code Docs Tool]
 
-H[Your VectorDBSystem] --> E
+H[VectorDBSystem] --> E
 I[DuckDuckGo API] --> D
 J[CrewAI Docs] --> G
 ```
@@ -94,7 +94,7 @@ crewai-dynamic-agents/
 │   │   ├── entity_extraction_tool.py # NER
 │   │   └── code_docs_tool.py # Documentation search
 │   ├── core/ # ⚙️ Core system
-│   │   ├── vector_db.py # Your VectorDBSystem
+│   │   ├── vector_db.py # VectorDBSystem
 │   │   ├── dynamic_crew.py # Crew orchestration
 │   │   └── crew_builder.py # Utility builders
 │   ├── models/ # 📋 Data models
@@ -123,7 +123,7 @@ crewai-dynamic-agents/
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/crewai-dynamic-agents.git
+git clone https://github.com/dhirajkiran007/crewai-dynamic-agents.git
 cd crewai-dynamic-agents
 ```
 
@@ -416,8 +416,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 * **Documentation**: Check the inline code documentation
-* **Issues**: [GitHub Issues](https://github.com/yourusername/crewai-dynamic-agents/issues)
-* **Discussions**: [GitHub Discussions](https://github.com/yourusername/crewai-dynamic-agents/discussions)
+* **Issues**: [GitHub Issues](https://github.com/dhirajkiran007/crewai-dynamic-agents/issues)
+* **Discussions**: [GitHub Discussions](https://github.com/dhirajkiran007/crewai-dynamic-agents/discussions)
 
 ## 🗺️ Roadmap
 
@@ -435,3 +435,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Made with ❤️ using CrewAI, MCP, and Python**
 
 *Transform your ideas into intelligent AI agent workflows with flexible architecture*
+
